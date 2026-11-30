@@ -1,5 +1,7 @@
 # Bionic Boarder Simulation Tool
 
+<img src="assets/longboard_paddle_animation.gif" alt="Longboard paddling" width="100%">
+
 This simulation tool's purpose is to support the ongoing development of the [Bionic Boarder](https://bionic-boarder.web.app/) Android application.
 
 The simulation models a rider operating a land paddle board, where propulsion is achieved using a stick paddle across a dynamically varying terrain.  At the start of the simulation, the rider is stationary. The terrain slope changes randomly at periodic intervals, and the rider applies paddle strokes at regular intervals as well. Movement of the board is driven by a combination of gravitational force and rider input.
