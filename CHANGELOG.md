@@ -1,4 +1,4 @@
-## [2.0.0] - 11/TBD/2026
+## [2.0.0] - 11/30/2026
 - Fixed a timing drift issue in the kinematic loop.
 - Updated the electric longboard state recording to include the calculated quaternion values. 
 - Implemented a motor current control scheme that responds to a VESC COMM_SET_CURRENT command. 
