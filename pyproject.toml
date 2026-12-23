@@ -4,6 +4,7 @@ version = "0.1.0"
 description = ""
 authors = ["bobacktech <bobacktech@gmail.com>"]
 readme = "README.md"
+license = "LicenseRef-MITNC-1.0"
 
 [tool.poetry.dependencies]
 python = "3.12.3"
