@@ -1,3 +1,6 @@
+## [2.0.1] - 12/23/2026
+- Added the MIT + NO CLAUDE License (MITNC-1.0) to the repo.
+
 ## [2.0.0] - 11/30/2026
 - Fixed a timing drift issue in the kinematic loop.
 - Updated the electric longboard state recording to include the calculated quaternion values. 

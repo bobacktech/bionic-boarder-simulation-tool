@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "bionic-boarder-simulation-tool"
-version = "0.1.0"
+version = "2.0.1"
 description = ""
 authors = ["bobacktech <bobacktech@gmail.com>"]
 readme = "README.md"
